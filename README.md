@@ -18,6 +18,6 @@
 
 ## 早期作品
 ### 第12个圣诞夜
-一座可以自由探索的圣诞城市，穿过雨雪交替的街巷，走进灯火通明的室内。[体验作品](https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site/) · [开源工程](https://github.com/velunelle/the-second-christmas-night)
+一座可以自由探索的圣诞城市，穿过雨雪交替的街巷，走进灯火通明的室内。[体验作品](https://velunelle.github.io/the-twelfth-christmas-night/) · [开源工程](https://github.com/velunelle/the-twelfth-christmas-night)
 ### 雪花开屏动效
 以冰晶、光影与空间纵深构成的动态开屏。[观看作品](https://vespera-canvas-sn002.vercel.app/v3.2.0-natural-falling-snow.html)
