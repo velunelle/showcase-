@@ -1,21 +1,25 @@
-# Velunelle · 交互作品选集
+# Velunelle · 作品选集
 
-我用浏览器做一些可以走进去、可以触碰，也可以和朋友一起玩的故事。
+## 白噪音水面交互
 
-## 双人游戏　/　女巫的毒药
+轻触水面，听雨与猫叫。 [观看作品](https://rain-glass-velunelle.fuzzy-egret-1442.chatgpt.site)
 
-两位女巫隔桌而坐，各自在一份甜点里藏下毒药。每次伸手前，你都得猜一下，对面的人为什么偏偏放过了那块蛋糕。
+## 女巫的毒药
 
-[开始游戏](https://witches-banquet.fuzzy-egret-1442.chatgpt.site/)　·　[联机与实现](https://github.com/velunelle/witches-banquet)
+双人联机甜点推理游戏。 [观看作品](https://witches-banquet.fuzzy-egret-1442.chatgpt.site)
 
-## 3D 城市漫游　/　第二个圣诞夜
+## 第12个圣诞夜
 
-沿着亮灯的街道走进雪夜，或把镜头交给自动漫游。切换到雨夜，看看同一排灯光落在湿漉漉的街面上是什么样子。
+可自由漫游的雨雪城市。 [观看作品](https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site)
 
-[进入城市](https://snowfall-nocturne-velunelle.fuzzy-egret-1442.chatgpt.site/)　·　[Three.js 实现与改编署名](https://github.com/velunelle/the-second-christmas-night)
+## 白鸽之梦
 
-## 卡牌交互　/　星潮秘仪
+18秒竖屏角色概念短片。 [观看作品](https://dove-dream-velunelle.fuzzy-egret-1442.chatgpt.site/dove.mp4)
 
-用一次抽牌体验手势与画面之间的呼应。观察牌面如何随操作改变位置，直到命运揭晓。
+## 雪花开屏动效
 
-[展开牌阵](https://velunelle-night-atlas.vercel.app/)　·　[交互设计与来源](https://github.com/velunelle/Vespera-Canvas/tree/main/effects/CR-001-night-atlas)
+带空间纵深的动态雪晶。 [观看作品](https://vespera-canvas-sn002.vercel.app/v3.2.0-natural-falling-snow.html)
+
+## 维多利亚工作台
+
+维多利亚风格的交互工作台。 [观看作品](https://sangweina.fuzzy-egret-1442.chatgpt.site)
